@@ -1,7 +1,49 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-03",
  "hinweis": "Linkliste fuer www.riedberg.at/links-aus-instagram/ – Format: [Datum JJJJ-MM-TT, Titel, Link, Posting-Thema]; Datum leer = immer sichtbar",
  "links": [
+  [
+   "2026-12-15",
+   "Unser digitaler Concierge – Gäste-App",
+   "https://staymate.at/c777a1/",
+   "ALLES HOTEL | DER RIEDBERG FÜR DIE HOSENTASCHE"
+  ],
+  [
+   "2026-12-13",
+   "Entdecken Sie unsere überarbeitete Website",
+   "https://www.riedberg.at/",
+   "ALLES DIGITAL | SCHON ENTDECKT?"
+  ],
+  [
+   "2026-12-13",
+   "Veranstaltungen am Riedberg",
+   "https://www.riedberg.at/veranstaltungen/",
+   "ALLES DIGITAL | SCHON ENTDECKT?"
+  ],
+  [
+   "2026-12-11",
+   "Bier des Monats – Schnaitl Winterbier",
+   "https://www.riedberg.at/bier-des-monats/",
+   "BIER DES MONATS | SCHNAITL WINTERBIER"
+  ],
+  [
+   "2026-12-11",
+   "Entdecken Sie unsere Bierkarte",
+   "https://www.riedberg.at/bierkarte/",
+   "BIER DES MONATS | SCHNAITL WINTERBIER"
+  ],
+  [
+   "2026-12-07",
+   "Entdecken Sie unseren einzigartigen Bierkeller",
+   "https://www.riedberg.at/bier/bierkeller/",
+   "ALLES SAMICHLAUS | WAS MAN MIT EINEM BIER SO ALLES MACHEN KANN …"
+  ],
+  [
+   "2026-12-05",
+   "Gemeinsame Zeit verschenken – Gutscheinbestellung",
+   "https://www.riedberg.at/gutscheinbestellung/#bestellen",
+   "ALLES GESCHENKE | GEMEINSAME ZEIT VERSCHENKEN"
+  ],
   [
    "2026-12-03",
    "Samichlaus – Sektionsveranstaltung am 5. Dezember",
@@ -997,18 +1039,6 @@
    "Bierurlaub im Innviertel – Bierreise-Finder",
    "https://www.riedberg.at/bierreise-finder/",
    "ALLES Bierstil | Auflösung #33"
-  ],
-  [
-   "",
-   "Erlebnisgutschein & Geschenke vom Riedberg",
-   "https://www.riedberg.at/erlebnisgutschein/",
-   ""
-  ],
-  [
-   "",
-   "Newsletter „Buchstabensuppe vom Riedberg“ abonnieren",
-   "https://eepurl.com/giLagL",
-   ""
   ]
  ]
 }
