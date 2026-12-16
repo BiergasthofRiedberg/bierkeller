@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-16",
  "hinweis": "Linkliste fuer www.riedberg.at/links-aus-instagram/ – Format: [Datum JJJJ-MM-TT, Titel, Link, Posting-Thema]; Datum leer = immer sichtbar",
  "links": [
+  [
+   "",
+   "WhatsApp-Kanal – Kellerfund der Woche & Bier des Monats zum Mitwählen",
+   "https://whatsapp.com/channel/0029VbA7IRQ002T7lVIep13s",
+   "IMMER | UNSER WHATSAPP-KANAL"
+  ],
   [
    "2026-12-15",
    "Unser digitaler Concierge – Gäste-App",
